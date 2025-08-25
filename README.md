@@ -59,13 +59,10 @@
   I'm open to collaborating on interesting data projects and exploring new opportunities. Feel free to reach out!
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin-profile/" target="_blank">
+  <a href="https://www.linkedin.com/in/sharath-chandra-056771349" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:your.email@example.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-<a href="mailto:katukojwala.sharathchandra.2429@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=katukojwala.sharathchandra.2429@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 </p>
